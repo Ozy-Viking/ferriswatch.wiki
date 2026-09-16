@@ -1,1 +1,1 @@
-Welcome to the ferriswatch wiki!
+See readme: \[\[../README|README.md]]
